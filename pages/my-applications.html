@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заявки - Корочки.есть</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Корочки.есть</h1>
+                <p>Портал дополнительного профессионального образования</p>
+            </div>
+            <nav class="nav">
+                <a href="../index.html" class="nav-link">Главная</a>
+                <a href="create-application.html" class="nav-link">Создать заявку</a>
+                <a href="my-applications.html" class="nav-link">Мои заявки</a>
+                <a href="../index.html" class="nav-link">Выход</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="admin-header">
+                <h2>Мои заявки</h2>
+                <a href="create-application.html" class="btn btn-primary">Создать новую заявку</a>
+            </div>
+
+            <div id="userInfo" class="card">
+                <h3>Информация о пользователе</h3>
+                <p><strong>ФИО:</strong> <span id="userFullName"></span></p>
+                <p><strong>Email:</strong> <span id="userEmail"></span></p>
+            </div>
+
+            <div class="table-container">
+                <h3>Список заявок</h3>
+                <div id="applicationsList">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Курс</th>
+                                <th>Дата начала</th>
+                                <th>Способ оплаты</th>
+                                <th>Статус</th>
+                                <th>Дата создания</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Веб-разработка</td>
+                                <td>15.07.2024</td>
+                                <td>Банковская карта</td>
+                                <td><span class="status status-new">Новая</span></td>
+                                <td>01.07.2024 10:30</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Python для начинающих</td>
+                                <td>01.08.2024</td>
+                                <td>Наличные</td>
+                                <td><span class="status status-approved">Одобрена</span></td>
+                                <td>15.06.2024 14:20</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Дизайн интерфейсов</td>
+                                <td>20.07.2024</td>
+                                <td>Перевод на телефон</td>
+                                <td><span class="status status-rejected">Отклонена</span></td>
+                                <td>10.06.2024 09:15</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Корочки.есть. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

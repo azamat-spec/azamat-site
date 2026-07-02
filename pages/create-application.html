@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание заявки - Корочки.есть</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Корочки.есть</h1>
+                <p>Портал дополнительного профессионального образования</p>
+            </div>
+            <nav class="nav">
+                <a href="../index.html" class="nav-link">Главная</a>
+                <a href="create-application.html" class="nav-link">Создать заявку</a>
+                <a href="my-applications.html" class="nav-link">Мои заявки</a>
+                <a href="#" class="nav-link" onclick="logout(); return false;">Выход</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="form-container">
+                <h2>Формирование заявки на обучение</h2>
+                <form id="applicationForm">
+                    <div class="form-group">
+                        <label for="courseName">Наименование курса *</label>
+                        <input type="text" id="courseName" name="courseName" placeholder="Например: Веб-разработка" required>
+                        <div id="courseNameError" class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="startDate">Желаемая дата начала обучения *</label>
+                        <input type="date" id="startDate" name="startDate" required>
+                        <div id="startDateError" class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paymentMethod">Способ оплаты *</label>
+                        <select id="paymentMethod" name="paymentMethod" required>
+                            <option value="">Выберите способ оплаты</option>
+                            <option value="card">Банковская карта</option>
+                            <option value="cash">Наличные</option>
+                            <option value="transfer">Перевод на телефон</option>
+                        </select>
+                        <div id="paymentMethodError" class="error-message"></div>
+                    </div>
+
+                    <button type="submit" class="form-submit">Отправить заявку</button>
+                    <div id="successMessage" class="success-message"></div>
+                    <div id="errorMessage" class="error-message"></div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Корочки.есть. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
